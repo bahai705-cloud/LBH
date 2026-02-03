@@ -1,0 +1,44 @@
+dashboard GOLD USD VND YEN.HTML
+@@ -0,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Tài Chính: Tỷ Giá & Giá Vàng</title>
+    
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dashboard Tỷ Giá & Giá Vàng Tự Động">
+    <meta property="og:description" content="Cập nhật tỷ giá ngoại tệ và giá vàng thời gian thực.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #1e293b, #334155);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-900 pb-10">
+
+    <div class="max-w-xl mx-auto px-4 pt-8">
+        <!-- Header -->
+        <header class="flex justify-between items-center mb-6">
+            <div>
+                <h1 class="text-2xl font-extrabold text-slate-800 tracking-tight">Tài Chính Cá Nhân</h1>
+                <p class="text-sm text-slate-500 font-medium">Dữ liệu tự động cập nhật 24/7</p>
+            </div>
+            <div id="status-container" class="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-sm border border-slate-100">
+                <div id="status-dot" class="h-2 w-2 rounded-full bg-slate-300"></div>
+                <span id="status-text" class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Khởi tạo</span>
+            </div>
